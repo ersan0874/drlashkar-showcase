@@ -23,6 +23,7 @@ Built by [Toraj Mohseni](https://torajmohseni.ir) — design, development and ma
 - [The problem](#the-problem)
 - [How it works](#how-it-works)
 - [Features](#features)
+- [What the admin panel can do](#what-the-admin-panel-can-do)
 - [Gallery](#gallery)
 - [Architecture & technology](#architecture--technology)
 - [Status & roadmap](#status--roadmap)
@@ -55,8 +56,24 @@ Built by [Toraj Mohseni](https://torajmohseni.ir) — design, development and ma
 | Email-code sign-in | No password to forget; fast sign-in on the phone |
 | Deposit held until details are complete | Money never gets lost and no booking is left ownerless |
 | Secretary calendar | All bookings in one place; the clinic keeps final control |
+| Full admin panel | Secretary and doctor manage bookings, patients, deposits and articles from one place |
 | Educational articles & SEO | Patients arrive from Google, not only from Instagram |
 | Persian, RTL, mobile-first | Most patients come by phone; the site is built for that |
+
+## What the admin panel can do
+
+The site is not just a showcase; behind it is an admin panel the secretary and the doctor use every day. It has two separate roles — doctor and secretary — each with its own account.
+
+| Panel section | What it does |
+|---|---|
+| Secretary weekly calendar | Saturday-to-Friday week in Jalali dates with the state of every slot; the secretary sees at a glance which hours are taken and which are free |
+| Manual booking entry | A phone or walk-in patient is booked on the spot and that hour closes for online booking; two bookings never land on the same hour |
+| Confirm, cancel, reschedule | Clear, prominent actions, with a card layout on the secretary's phone |
+| Patient search | Search auto-fills and locks the patient's name, mobile and email; a new patient is registered as a site member right there |
+| Attendance tracking | Each booking records whether the patient showed up or not, so their history stays clear |
+| Deposit management | Every deposit has its own unique amount and is matched automatically against the bank SMS; money is held until the patient completes their information, and an unclaimed payment stays for manual review |
+| Articles & SEO | Articles are written in the panel, and before publishing the draft can be previewed exactly as the public page — visible only to a signed-in admin, not to Google or visitors |
+| Site statistics | Traffic and site performance are visible in its own built-in stats, and the analytics ID is set from inside the panel |
 
 ## Gallery
 
